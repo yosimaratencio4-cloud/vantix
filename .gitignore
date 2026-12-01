@@ -1,0 +1,8 @@
+BACKEND/target/
+*.class
+.DS_Store
+
+# Vaadin / frontend build
+BACKEND/node_modules/
+BACKEND/src/main/frontend/generated/
+BACKEND/frontend/generated/
